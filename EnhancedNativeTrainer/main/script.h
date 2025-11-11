@@ -1,0 +1,6 @@
+#pragma once
+#include "..\include\natives.h"
+#include "..\include\types.h"
+#include "..\include\main.h"
+
+void ScriptMain();

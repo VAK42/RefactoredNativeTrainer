@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="EnhancedNativeTrainer/EnhancedNativeTrainer.vcxproj" Id="3755b2ee-4669-4b7a-ab03-7d49dcddf976" />
+</Solution>
